@@ -23,3 +23,4 @@
 
 # Ссылки
 [Диагностика DSG (статья на drive2)](https://www.drive2.ru/l/384355/)
+[Большое обсуждение проблем DQ200 на форуме yeti-клуба](http://www.club-yeti.ru/forum/showthread.php?t=1870)
