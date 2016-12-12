@@ -1,5 +1,5 @@
 ### 1. Тест стрелок
-Блок 17 -> Длинное кодирование -> Байт 1 -> Бит 0 (вкл)
+* Блок 17 -> Длинное кодирование -> Байт 1 -> Бит 0 (вкл)
 
 ### 2. Включение задних габаритов в режиме только ДХО
 * Блок 09 -> Закрытая область (31347) -> Адаптация ->
@@ -75,7 +75,7 @@ Fog Light
 * (28) Access Control 2 — Menuesteuerung Regenschliessen (Menu Control Rain close) – aktiv
 
 ### 19. TSC:
-Блок 44 -> Закрытая область (19249) -> Длинное кодирование -> Байт 0 -> Бит 2-3 выбрать with learned value
+* Блок 44 -> Закрытая область (19249) -> Длинное кодирование -> Байт 0 -> Бит 2-3 выбрать with learned value
 
 ### 20. Выбор активного профиля вождения
 * Блок 44 -> Закрытая область (19249) -> Длинное кодирование -> Байт 0 -> Бит 7 (вкл) Driving Profile Selection active
@@ -115,16 +115,16 @@ Fog Light
 * driveng light and parking lightZahl der aktivern Sheinwerfer Auf 2 limitieren — aktiv
 
 **СТАРЫЙ СПОСОБ**
-адаптация
-Leuchte12NL LB45
-Lichtfunktion C 12: Lichthupe generеll
-Dimmwert CD 12: 0
-Dimming Direction CD 12: minimize
+* адаптация
+* Leuchte12NL LB45
+* Lichtfunktion C 12: Lichthupe generеll
+* Dimmwert CD 12: 0
+* Dimming Direction CD 12: minimize
 далее
-Leuchte13NL RB5
-Lichtfunktion C 12: Lichthupe generеll
-Dimmwert CD 12: 0
-Dimming Direction CD 12: minimize
+* Leuchte13NL RB5
+* Lichtfunktion C 12: Lichthupe generеll
+* Dimmwert CD 12: 0
+* Dimming Direction CD 12: minimize
 
 ### 24. ДХО выключаются при ручнике
 * Блок 09 -> Закрытая область (31347) -> Адаптация ->
@@ -161,9 +161,9 @@ Dimming Direction CD 12: minimize
 можно выбрать из списка режимы, я поставил USA, Canada, так горят обе стороны
 
 з.ы. некоторые коды для блоков
-31347 — 09
-20103 + 40168 — 03,17
-14117 = 13
-27971 = 01
-19249 = 44
+* 31347 — 09
+* 20103 + 40168 — 03,17
+* 14117 = 13
+* 27971 = 01
+* 19249 = 44
 
